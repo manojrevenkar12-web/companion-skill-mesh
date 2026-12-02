@@ -1,0 +1,59 @@
+/* Tokens. Lane colours are the validated categorical order from the dataviz reference; every lane is also labelled,
+   so colour never carries a team's identity alone. Designs: the mesh in ink, alternatives in grey. */
+:root {
+  --paper: #f1f4f2;
+  --surface: #ffffff;
+  --ink: #17231f;
+  --ink-2: #4f5b56;
+  --rule: #d6ddd9;
+  --rule-strong: #98a39e;
+  --band: #e4e9e6;
+  --bubble: #e8eeeb;
+
+  --lane-health_answers: #257de0;
+  --lane-insurance_support: #f47230;
+  --lane-prevention_programmes: #00b894;
+  --lane-shop: #f2a600;
+  --lane-doctor_handoff: #ee7fac;
+
+  --model: #17231f;
+  --status-quo: #8d9893;
+  --other: #b9c2bd;
+
+  --good: #2f7d32;
+  --warn: #b45309;
+  --bad: #b42318;
+
+  --display: "Sora Variable", "Sora", system-ui, sans-serif;
+  --text: "Figtree Variable", "Figtree", system-ui, sans-serif;
+
+  --step--1: 0.84rem;
+  --step-0: 1rem;
+  --step-1: 1.17rem;
+  --step-2: 1.45rem;
+  --step-3: 2rem;
+  --step-4: clamp(2.3rem, 4.6vw, 3.6rem);
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-8: 4rem;
+
+  --radius: 10px;
+  --radius-bubble: 16px;
+  --measure: 66ch;
+  --page: 1180px;
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --dur-quick: 180ms;
+}
+
+* { box-sizing: border-box; margin: 0; }
+html { background: var(--paper); color: var(--ink); font-family: var(--text); line-height: 1.55; }
+body { font-size: var(--step-0); -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { font-family: var(--display); line-height: 1.08; letter-spacing: -0.02em; font-weight: 650; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.9em; }
+:focus-visible { outline: 3px solid var(--lane-health_answers); outline-offset: 2px; }

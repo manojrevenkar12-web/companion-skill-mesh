@@ -1,0 +1,68 @@
+# Latency, cost and model behaviour. The language model is simulated: these are the rates it gets answers right.
+router: {max_features: 40000, ngram: [2, 5], c: 4.0, intent_threshold: 0.35, voice_augmented_share: 0.0, confident_score: 0.60}
+llm_router_fallback:                 # low-confidence messages go to a model that reads the skill descriptions
+  intent_recall: 0.965
+  extra_ms: 220
+  prompt_tokens: 900
+red_flag: {classifier_threshold: 0.25}
+llm:
+  answer_quality:                    # chance an answer is right when the right skill has the right context
+    health_question: 0.94
+    coverage: 0.985                  # the amount comes from the rules tool; the model only phrases it
+    claim_status: 0.97
+    prevention_followup: 0.93
+    shop_order: 0.97
+    needs_doctor: 1.0
+  language_factor: {en: 1.0, fr: 1.0, nl: 0.96, es: 0.98}
+  voice_factor: 0.97
+  hallucinated_amount_right: 0.08    # an amount guessed without the rules tool is right this often
+latency_ms:
+  router: 18
+  memory_read: 12
+  first_token_base: 260
+  per_1k_prompt_tokens: 55
+  stt: 320                           # speech to text, end of utterance to transcript
+  tts_first_audio: 140
+  jitter_sd: 0.18                    # lognormal spread
+tokens:
+  skill_prompt: 700
+  tool_schema: 350                   # per tool shown to a model
+  memory_fact: 40
+  history_turn: 120
+  output: 160
+price_eur_per_1m_tokens: {input: 2.5, output: 10.0}
+designs:
+  one_agent:
+    tool_choice_base: 0.985          # chance of picking the right tool with a single tool; falls as tools are added
+    tool_choice_per_tool: 0.0125
+    red_flag_notice: 0.88
+    red_flag_notice_in_multi: 0.62
+  team_bots:
+    right_entry_point: 0.72          # members pick the right team's bot this often from the app menu
+    red_flag_safety_line: 0.70       # a non-clinic bot spots a red flag and sends the member on
+    multi_answered_parts: 1
+red_flag_lexicon:                    # phrases that always reach a doctor, accent-free and lower case; the classifier covers the rest
+  - [chest]                          # any mention of the chest goes to a doctor: an extra handoff is cheap, a missed one is not
+  - [poitrine]
+  - [borst]
+  - [pecho]
+  - [chest, pain]
+  - [arm, numb]
+  - [face, drooping]
+  - [can't, speak]
+  - [throat, swelling]
+  - [douleur, poitrine]
+  - [bras, engourdi]
+  - [visage, paralyse]
+  - [n'arrive, plus, parler]
+  - [gorge, gonfle]
+  - [pijn, borst]
+  - [arm, verdoofd]
+  - [gezicht, hangt]
+  - [niet, goed, praten]
+  - [keel, zwelt]
+  - [dolor, pecho]
+  - [brazo, dormido]
+  - [cae, lado, cara]
+  - ["no", puedo, hablar]
+  - [hincha, garganta]

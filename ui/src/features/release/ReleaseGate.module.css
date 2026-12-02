@@ -1,0 +1,15 @@
+.list { list-style: none; padding: 0; display: grid; gap: var(--space-2); }
+.row { display: grid; grid-template-columns: 16rem 1fr 13rem; gap: var(--space-4); align-items: center; background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius); padding: var(--space-3) var(--space-4); }
+.pick { border-color: var(--ink); box-shadow: inset 4px 0 0 var(--ink); }
+.label { display: grid; font-size: var(--step--1); }
+.label span, .after { color: var(--ink-2); font-size: 0.8rem; }
+.after { display: grid; text-align: right; font-variant-numeric: tabular-nums; }
+.dots { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.dots i, .key i { display: inline-block; width: 12px; height: 12px; border-radius: 50%; }
+.harmShipped { background: var(--bad); }
+.harmStopped { border: 2px solid var(--rule-strong); }
+.goodBlocked { background: var(--warn); border-radius: 2px !important; }
+.gap { width: var(--space-3); }
+.key { display: flex; flex-wrap: wrap; gap: var(--space-4); font-size: 0.8rem; color: var(--ink-2); }
+.key span { display: inline-flex; align-items: center; gap: var(--space-2); }
+@media (max-width: 860px) { .row { grid-template-columns: 1fr; } .after { text-align: left; } }

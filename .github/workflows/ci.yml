@@ -1,0 +1,60 @@
+name: ci
+on:
+  push: {branches: [main]}
+  pull_request:
+permissions: {contents: read}
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix: {python: ["3.12", "3.13"]}
+    services:
+      postgres:
+        image: postgres:16
+        env: {POSTGRES_USER: companion, POSTGRES_PASSWORD: companion, POSTGRES_DB: companion}
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U companion" --health-interval 2s --health-retries 20
+    env:
+      DATABASE_URL: postgresql+psycopg://companion:companion@localhost:5432/companion
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "${{ matrix.python }}", cache: pip}
+      - run: pip install -e ".[dev]"
+      - run: ruff check src tests scripts && ruff format --check src tests scripts
+      - run: mypy
+      - run: pytest -q -rs
+  heldout-lock:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -e .
+      - run: python scripts/lock.py --check
+  ui:
+    runs-on: ubuntu-latest
+    defaults: {run: {working-directory: ui}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22, cache: npm, cache-dependency-path: ui/package-lock.json}
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose up -d --build
+      - run: |
+          for i in $(seq 1 60); do curl -fs localhost:8080/healthz && exit 0; sleep 1; done
+          docker compose logs; exit 1
+      - run: |
+          curl -fs -X PUT localhost:8080/v1/members/ci -H 'content-type: application/json' -d '{"country":"FR","language":"fr","plan":"standard"}'
+          curl -fs localhost:8080/v1/members/ci/messages -H 'content-type: application/json' \
+            -d '{"text":"J'"'"'ai payé 50 € pour une consultation chez le généraliste, combien je récupère ?"}' \
+            | python3 -c "import json,sys; d=json.load(sys.stdin); c=d['cards'][0]; assert c['type']=='reimbursement' and c['statutory']==19.0, d"
+      - if: failure()
+        run: docker compose logs

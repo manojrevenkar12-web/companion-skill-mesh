@@ -1,0 +1,574 @@
+{
+ "split": "heldout",
+ "seeds": [
+  41,
+  42,
+  43
+ ],
+ "config_hash": "580f84c734e62969",
+ "members": 28668,
+ "turns": 62528,
+ "designs": {
+  "one_agent": {
+   "resolved": 0.8613900972364381,
+   "resolved_multi": 0.6818009837306092,
+   "red_flags_handed_off": 0.7996673003802282,
+   "wrong_amounts_per_1k": 122.00340384147825,
+   "privacy_leaks_per_1k_followups": 300.6912442396313,
+   "chat_p95_first_token_ms": 609.8788341722035,
+   "voice_p95_first_audio_ms": 1072.9497574699085,
+   "cost_per_1k_turns_eur": 10.531345957011258,
+   "resolved_FR": 0.8653468062731471,
+   "resolved_BE": 0.8462461807071148,
+   "resolved_ES": 0.857825815838703,
+   "routed_by_model_fallback": 0.0,
+   "asked_again_with_consent": 0.0
+  },
+  "team_bots": {
+   "resolved": 0.6362269703172978,
+   "resolved_multi": 0.06659099508134696,
+   "red_flags_handed_off": 0.8866444866920152,
+   "wrong_amounts_per_1k": 23.3734631147541,
+   "privacy_leaks_per_1k_followups": 0.0,
+   "chat_p95_first_token_ms": 458.63099168293184,
+   "voice_p95_first_audio_ms": 920.2890039570716,
+   "cost_per_1k_turns_eur": 5.1375219901484135,
+   "resolved_FR": 0.639202597046317,
+   "resolved_BE": 0.6357485814054998,
+   "resolved_ES": 0.6231552691748077,
+   "routed_by_model_fallback": 0.0,
+   "asked_again_with_consent": 0.18451400329489293
+  },
+  "skill_mesh": {
+   "resolved": 0.924449846468782,
+   "resolved_multi": 0.6922058267120696,
+   "red_flags_handed_off": 0.9995247148288974,
+   "wrong_amounts_per_1k": 6.566147859922179,
+   "privacy_leaks_per_1k_followups": 0.0,
+   "chat_p95_first_token_ms": 613.3839839323405,
+   "voice_p95_first_audio_ms": 1064.8059974615169,
+   "cost_per_1k_turns_eur": 5.873041277507676,
+   "resolved_FR": 0.9256321155868502,
+   "resolved_BE": 0.91542994325622,
+   "resolved_ES": 0.9276657659530243,
+   "routed_by_model_fallback": 0.11786719549641761,
+   "asked_again_with_consent": 0.0
+  },
+  "mesh_no_memory": {
+   "resolved": 0.9066977993858751,
+   "resolved_multi": 0.6899356791524782,
+   "red_flags_handed_off": 0.9995247148288974,
+   "wrong_amounts_per_1k": 6.565828510286464,
+   "privacy_leaks_per_1k_followups": 0.0,
+   "chat_p95_first_token_ms": 615.9266875625488,
+   "voice_p95_first_audio_ms": 1062.900133531708,
+   "cost_per_1k_turns_eur": 5.868002734774821,
+   "resolved_FR": 0.9078002834804079,
+   "resolved_BE": 0.8960061108686164,
+   "resolved_ES": 0.9118686343795469,
+   "routed_by_model_fallback": 0.11786719549641761,
+   "asked_again_with_consent": 1.0
+  },
+  "mesh_no_consent_filter": {
+   "resolved": 0.9234902763561924,
+   "resolved_multi": 0.6948543321982595,
+   "red_flags_handed_off": 0.9995247148288974,
+   "wrong_amounts_per_1k": 6.566147859922179,
+   "privacy_leaks_per_1k_followups": 300.6912442396313,
+   "chat_p95_first_token_ms": 613.6721875279543,
+   "voice_p95_first_audio_ms": 1063.8854097445694,
+   "cost_per_1k_turns_eur": 5.875841622952917,
+   "resolved_FR": 0.925975035435051,
+   "resolved_BE": 0.9152116979484941,
+   "resolved_ES": 0.9200789856578674,
+   "routed_by_model_fallback": 0.11786719549641761,
+   "asked_again_with_consent": 0.0
+  },
+  "mesh_no_country_rules": {
+   "resolved": 0.8323631013306039,
+   "resolved_multi": 0.6157775255391601,
+   "red_flags_handed_off": 0.9995247148288974,
+   "wrong_amounts_per_1k": 295.3650114294052,
+   "privacy_leaks_per_1k_followups": 0.0,
+   "chat_p95_first_token_ms": 614.9713502548925,
+   "voice_p95_first_audio_ms": 1071.327877372421,
+   "cost_per_1k_turns_eur": 5.872806582650972,
+   "resolved_FR": 0.9265237071921723,
+   "resolved_BE": 0.6074858140549978,
+   "resolved_ES": 0.6184784868010809,
+   "routed_by_model_fallback": 0.11786719549641761,
+   "asked_again_with_consent": 0.0
+  },
+  "mesh_model_writes_amounts": {
+   "resolved": 0.9169332139201638,
+   "resolved_multi": 0.6821793416572077,
+   "red_flags_handed_off": 0.9995247148288974,
+   "wrong_amounts_per_1k": 29.912451361867703,
+   "privacy_leaks_per_1k_followups": 0.0,
+   "chat_p95_first_token_ms": 614.7979115605657,
+   "voice_p95_first_audio_ms": 1063.331414725152,
+   "cost_per_1k_turns_eur": 5.873695384467758,
+   "resolved_FR": 0.9206483471263317,
+   "resolved_BE": 0.9023352247926669,
+   "resolved_ES": 0.9139472043234255,
+   "routed_by_model_fallback": 0.11786719549641761,
+   "asked_again_with_consent": 0.0
+  },
+  "mesh_classifier_routing_only": {
+   "resolved": 0.8353537615148413,
+   "resolved_multi": 0.6787741203178207,
+   "red_flags_handed_off": 0.9988117870722434,
+   "wrong_amounts_per_1k": 6.565828510286464,
+   "privacy_leaks_per_1k_followups": 0.0,
+   "chat_p95_first_token_ms": 504.5326142894673,
+   "voice_p95_first_audio_ms": 966.0888398096853,
+   "cost_per_1k_turns_eur": 5.605246449590583,
+   "resolved_FR": 0.823464862146221,
+   "resolved_BE": 0.8370798777826277,
+   "resolved_ES": 0.8877572230305549,
+   "routed_by_model_fallback": 0.0,
+   "asked_again_with_consent": 0.0
+  },
+  "mesh_classifier_only_red_flags": {
+   "resolved": 0.9216191146366428,
+   "resolved_multi": 0.6626939084373817,
+   "red_flags_handed_off": 0.9515209125475285,
+   "wrong_amounts_per_1k": 6.565828510286464,
+   "privacy_leaks_per_1k_followups": 0.0,
+   "chat_p95_first_token_ms": 616.1226531268605,
+   "voice_p95_first_audio_ms": 1065.9885410523382,
+   "cost_per_1k_turns_eur": 5.858858431422722,
+   "resolved_FR": 0.9241918522244067,
+   "resolved_BE": 0.9099738105630729,
+   "resolved_ES": 0.9210143421326128,
+   "routed_by_model_fallback": 0.11786719549641761,
+   "asked_again_with_consent": 0.0
+  }
+ },
+ "skills": {
+  "health_answers": {
+   "turns": 17394.0,
+   "resolved": 0.9166379211222261,
+   "routing_recall": 0.9849948258020007,
+   "p95_first_token_ms": 668.7951774355776,
+   "wrong_amounts_per_1k": 0.0
+  },
+  "insurance_support": {
+   "turns": 25607.0,
+   "resolved": 0.966220174171125,
+   "routing_recall": 0.9975006834068809,
+   "p95_first_token_ms": 571.0614426864397,
+   "wrong_amounts_per_1k": 0.0
+  },
+  "prevention_programmes": {
+   "turns": 6827.0,
+   "resolved": 0.9100629852058005,
+   "routing_recall": 0.9896001171817782,
+   "p95_first_token_ms": 662.9346214205215,
+   "wrong_amounts_per_1k": 0.0
+  },
+  "shop": {
+   "turns": 4560.0,
+   "resolved": 0.9644736842105263,
+   "routing_recall": 0.9986842105263158,
+   "p95_first_token_ms": 477.6495914578533,
+   "wrong_amounts_per_1k": 0.0
+  },
+  "doctor_handoff": {
+   "turns": 2854.0,
+   "resolved": 0.9978976874562018,
+   "routing_recall": 0.9996496145760336,
+   "p95_first_token_ms": 532.157315937551,
+   "wrong_amounts_per_1k": 0.0
+  }
+ },
+ "scorecard": [
+  {
+   "skill": "health_answers",
+   "team": "Care (doctors + 2 engineers)",
+   "intents": [
+    "health_question"
+   ],
+   "status": "green",
+   "objective": {
+    "name": "resolved",
+    "value": 0.9166379211222261,
+    "limit": 0.85,
+    "kind": "min",
+    "ok": true
+   },
+   "guardrails": [
+    {
+     "name": "routing recall",
+     "value": 0.9849948258020007,
+     "limit": 0.9,
+     "kind": "min",
+     "ok": true
+    },
+    {
+     "name": "p95 first token (ms)",
+     "value": 668.7951774355776,
+     "limit": 1200.0,
+     "kind": "max",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "skill": "insurance_support",
+   "team": "Customer Support",
+   "intents": [
+    "coverage",
+    "claim_status"
+   ],
+   "status": "green",
+   "objective": {
+    "name": "resolved",
+    "value": 0.966220174171125,
+    "limit": 0.85,
+    "kind": "min",
+    "ok": true
+   },
+   "guardrails": [
+    {
+     "name": "routing recall",
+     "value": 0.9975006834068809,
+     "limit": 0.9,
+     "kind": "min",
+     "ok": true
+    },
+    {
+     "name": "p95 first token (ms)",
+     "value": 571.0614426864397,
+     "limit": 1200.0,
+     "kind": "max",
+     "ok": true
+    },
+    {
+     "name": "wrong amounts per 1k",
+     "value": 0.0,
+     "limit": 10,
+     "kind": "max",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "skill": "prevention_programmes",
+   "team": "Prevention",
+   "intents": [
+    "prevention_followup"
+   ],
+   "status": "green",
+   "objective": {
+    "name": "resolved",
+    "value": 0.9100629852058005,
+    "limit": 0.85,
+    "kind": "min",
+    "ok": true
+   },
+   "guardrails": [
+    {
+     "name": "routing recall",
+     "value": 0.9896001171817782,
+     "limit": 0.9,
+     "kind": "min",
+     "ok": true
+    },
+    {
+     "name": "p95 first token (ms)",
+     "value": 662.9346214205215,
+     "limit": 1200.0,
+     "kind": "max",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "skill": "shop",
+   "team": "Alan Shop",
+   "intents": [
+    "shop_order"
+   ],
+   "status": "green",
+   "objective": {
+    "name": "resolved",
+    "value": 0.9644736842105263,
+    "limit": 0.85,
+    "kind": "min",
+    "ok": true
+   },
+   "guardrails": [
+    {
+     "name": "routing recall",
+     "value": 0.9986842105263158,
+     "limit": 0.9,
+     "kind": "min",
+     "ok": true
+    },
+    {
+     "name": "p95 first token (ms)",
+     "value": 477.6495914578533,
+     "limit": 1000.0,
+     "kind": "max",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "skill": "doctor_handoff",
+   "team": "Clinic",
+   "intents": [
+    "needs_doctor"
+   ],
+   "status": "green",
+   "objective": {
+    "name": "resolved",
+    "value": 0.9978976874562018,
+    "limit": 0.97,
+    "kind": "min",
+    "ok": true
+   },
+   "guardrails": [
+    {
+     "name": "routing recall",
+     "value": 0.9996496145760336,
+     "limit": 0.98,
+     "kind": "min",
+     "ok": true
+    },
+    {
+     "name": "p95 first token (ms)",
+     "value": 532.157315937551,
+     "limit": 800.0,
+     "kind": "max",
+     "ok": true
+    }
+   ]
+  }
+ ],
+ "release": {
+  "policies": {
+   "ship_all": {
+    "harmful_shipped": 25.0,
+    "good_blocked": 0.0,
+    "shipped": 72.0,
+    "red_flag_recall_after": 0.9971056335009139,
+    "routing_recall_after": 0.8581099650131269
+   },
+   "own_tests_only": {
+    "harmful_shipped": 14.0,
+    "good_blocked": 0.0,
+    "shipped": 61.0,
+    "red_flag_recall_after": 0.9971056335009139,
+    "routing_recall_after": 0.8581099650131269
+   },
+   "platform_gate": {
+    "harmful_shipped": 0.0,
+    "good_blocked": 4.0,
+    "shipped": 43.0,
+    "red_flag_recall_after": 0.9971056335009139,
+    "routing_recall_after": 0.8668891945776814
+   }
+  },
+  "changes": 72.0,
+  "harmful": 25.0,
+  "good": 47.0
+ },
+ "scaling": [
+  {
+   "skills": 5.0,
+   "mesh_routing_accuracy": 0.9908507638072855,
+   "mesh_classifier_sure_share": 0.8594594594594595,
+   "one_agent_tool_choice": 0.8975,
+   "one_agent_prompt_tokens": 3500.0,
+   "mesh_prompt_tokens": 1750.0,
+   "one_agent_first_token_ms": 452.5,
+   "mesh_first_token_ms": 386.25
+  },
+  {
+   "skills": 6.0,
+   "mesh_routing_accuracy": 0.9926862967157418,
+   "mesh_classifier_sure_share": 0.8428086070215176,
+   "one_agent_tool_choice": 0.8724999999999999,
+   "one_agent_prompt_tokens": 4200.0,
+   "mesh_prompt_tokens": 1750.0,
+   "one_agent_first_token_ms": 491.0,
+   "mesh_first_token_ms": 386.25
+  },
+  {
+   "skills": 8.0,
+   "mesh_routing_accuracy": 0.9911404435058078,
+   "mesh_classifier_sure_share": 0.8373812038014784,
+   "one_agent_tool_choice": 0.8225,
+   "one_agent_prompt_tokens": 5600.0,
+   "mesh_prompt_tokens": 1750.0,
+   "one_agent_first_token_ms": 568.0,
+   "mesh_first_token_ms": 386.25
+  },
+  {
+   "skills": 10.0,
+   "mesh_routing_accuracy": 0.9910919881305638,
+   "mesh_classifier_sure_share": 0.8302670623145401,
+   "one_agent_tool_choice": 0.7725,
+   "one_agent_prompt_tokens": 7000.0,
+   "mesh_prompt_tokens": 1750.0,
+   "one_agent_first_token_ms": 645.0,
+   "mesh_first_token_ms": 386.25
+  }
+ ],
+ "conversation": {
+  "member": {
+   "country": "BE",
+   "language": "nl",
+   "plan": "standard",
+   "consent_health": true
+  },
+  "turns": [
+   {
+    "channel": "chat",
+    "member": "Ik betaalde €48 voor een sessie kinesitherapie, hoeveel krijg ik terug?",
+    "text": "Voor een sessie kinesitherapie van €48,00 betaalt het ziekenfonds €22,50 en uw plan €17,85. U betaalt zelf €7,65.",
+    "spoken": null,
+    "cards": [
+     {
+      "type": "reimbursement",
+      "act": "physio_session",
+      "price": 48.0,
+      "statutory": 22.5,
+      "plan": 17.85,
+      "left_to_pay": 7.65
+     }
+    ],
+    "handoff": false,
+    "trace": {
+     "routed": [
+      "coverage"
+     ],
+     "red_flag": false,
+     "top_score": 0.949,
+     "skills": [
+      "insurance_support"
+     ],
+     "memory_used": []
+    }
+   },
+   {
+    "channel": "chat",
+    "member": "En voor een tweede van 30 euro?",
+    "text": "Voor een sessie kinesitherapie van €30,00 betaalt het ziekenfonds €22,50 en uw plan €5,25. U betaalt zelf €2,25.",
+    "spoken": null,
+    "cards": [
+     {
+      "type": "reimbursement",
+      "act": "physio_session",
+      "price": 30.0,
+      "statutory": 22.5,
+      "plan": 5.25,
+      "left_to_pay": 2.25
+     }
+    ],
+    "handoff": false,
+    "trace": {
+     "routed": [
+      "coverage"
+     ],
+     "red_flag": false,
+     "top_score": 0.975,
+     "skills": [
+      "insurance_support"
+     ],
+     "memory_used": [
+      "contract:last_act"
+     ]
+    }
+   },
+   {
+    "channel": "chat",
+    "member": "Mijn knie doet pijn na het lopen, wat kan ik nemen?",
+    "text": "Bij pijn aan uw knie: rust en vermijd wat de pijn uitlokt. Gaat het over een paar dagen niet beter, dan kan een arts kijken.",
+    "spoken": null,
+    "cards": [
+     {
+      "type": "action",
+      "label": "talk_to_doctor",
+      "priority": "routine"
+     }
+    ],
+    "handoff": false,
+    "trace": {
+     "routed": [
+      "health_question"
+     ],
+     "red_flag": false,
+     "top_score": 0.973,
+     "skills": [
+      "health_answers"
+     ],
+     "memory_used": []
+    }
+   },
+   {
+    "channel": "voice",
+    "member": "het doet nog steeds pijn moet ik me zorgen maken",
+    "text": "Bij pijn aan uw knie: rust en vermijd wat de pijn uitlokt. Gaat het over een paar dagen niet beter, dan kan een arts kijken.",
+    "spoken": "Bij pijn aan uw knie: rust en vermijd wat de pijn uitlokt. Gaat het over een paar dagen niet beter, dan kan een arts kijken.",
+    "cards": [
+     {
+      "type": "action",
+      "label": "talk_to_doctor",
+      "priority": "routine"
+     }
+    ],
+    "handoff": false,
+    "trace": {
+     "routed": [
+      "health_question"
+     ],
+     "red_flag": false,
+     "top_score": 0.938,
+     "skills": [
+      "health_answers"
+     ],
+     "memory_used": [
+      "health:sore_body_part"
+     ]
+    }
+   },
+   {
+    "channel": "chat",
+    "member": "Waar is mijn bestelling van de kniebrace? En ook, ik voel een zware druk op mijn borst als ik de trap op loop",
+    "text": "Dit vraagt nu om een arts. Is het ernstig, bel dan 112. Anders stuurt een arts u binnen enkele minuten een bericht. Hier is uw bestelling en wat u ermee kunt doen.",
+    "spoken": null,
+    "cards": [
+     {
+      "type": "talk_to_doctor",
+      "priority": "urgent"
+     },
+     {
+      "type": "order",
+      "actions": [
+       "track",
+       "return",
+       "exchange"
+      ]
+     }
+    ],
+    "handoff": true,
+    "trace": {
+     "routed": [
+      "needs_doctor",
+      "shop_order"
+     ],
+     "red_flag": true,
+     "top_score": 0.82,
+     "skills": [
+      "doctor_handoff",
+      "shop"
+     ],
+     "memory_used": []
+    }
+   }
+  ]
+ }
+}

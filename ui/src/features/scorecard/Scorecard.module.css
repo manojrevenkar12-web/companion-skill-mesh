@@ -1,0 +1,16 @@
+.list { list-style: none; padding: 0; display: grid; gap: var(--space-3); grid-template-columns: repeat(auto-fit, minmax(13.5rem, 1fr)); }
+.item { background: var(--surface); border: 1px solid var(--rule); border-top: 4px solid var(--lane); border-radius: var(--radius); padding: var(--space-3) var(--space-4) var(--space-4); display: grid; gap: var(--space-2); align-content: start; }
+.head { display: grid; gap: var(--space-1); }
+.head h3 { font-size: var(--step-1); }
+.status { display: inline-flex; align-items: center; gap: var(--space-2); font-size: 0.8rem; font-weight: 600; }
+.icon { display: inline-grid; place-items: center; width: 1.2rem; height: 1.2rem; border-radius: 50%; color: var(--surface); font-size: 0.72rem; font-weight: 700; }
+.green .icon { background: var(--good); }
+.amber .icon { background: var(--warn); }
+.red .icon { background: var(--bad); }
+.team { color: var(--ink-2); font-size: 0.8rem; }
+.resolved { font-size: var(--step--1); }
+.resolved b { font-family: var(--display); font-size: var(--step-2); font-weight: 650; margin-right: var(--space-1); }
+.guards { list-style: none; padding: 0; display: grid; font-size: 0.78rem; }
+.guards li { display: grid; gap: 0; padding: var(--space-1) 0; border-top: 1px solid var(--rule); }
+.guards li span:first-child { color: var(--ink-2); }
+.missed span:last-child { color: var(--warn); font-weight: 700; }

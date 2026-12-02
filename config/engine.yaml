@@ -1,0 +1,4 @@
+seeds: {dev: [1, 2], heldout: [41, 42, 43]}
+router_training_seed: 7
+router_training_members: 6000
+scaling_skill_counts: [5, 6, 8, 10]

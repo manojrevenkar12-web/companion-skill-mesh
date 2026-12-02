@@ -1,0 +1,12 @@
+.pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr)); gap: var(--space-4); }
+.chart { background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius); padding: var(--space-3) var(--space-4); display: grid; gap: var(--space-2); }
+.chart figcaption { font-size: var(--step--1); font-weight: 600; }
+.chart svg { width: 100%; height: auto; overflow: visible; }
+.grid { stroke: var(--rule); }
+.axis { fill: var(--ink-2); font-size: 12px; font-family: var(--text); font-variant-numeric: tabular-nums; }
+.label { font-size: 12.5px; font-family: var(--text); fill: var(--ink); font-weight: 600; }
+.model path { fill: none; stroke: var(--model); stroke-width: 2.5; }
+.model circle { fill: var(--model); stroke: var(--surface); stroke-width: 2; }
+.quo path { fill: none; stroke: var(--status-quo); stroke-width: 2; stroke-dasharray: 5 4; }
+.quo circle { fill: var(--surface); stroke: var(--status-quo); stroke-width: 2; }
+.note { color: var(--ink-2); font-size: var(--step--1); }

@@ -1,0 +1,35 @@
+# Simplified, simulated reimbursement rules. Shapes follow each system (statutory share first, insurer top-up after),
+# the numbers are illustrative, not tariffs.
+acts: [gp_visit, physio_session, dental_crown, glasses, therapy_session, specialist_visit]
+countries:
+  FR:
+    currency: EUR
+    acts:
+      gp_visit:         {base: 30.0,  statutory_rate: 0.70, deductible: 2.0, typical_price: [30, 60]}
+      physio_session:   {base: 16.5,  statutory_rate: 0.60, deductible: 0.0, typical_price: [17, 40]}
+      dental_crown:     {base: 120.0, statutory_rate: 0.60, deductible: 0.0, typical_price: [450, 900]}
+      glasses:          {base: 30.0,  statutory_rate: 0.60, deductible: 0.0, typical_price: [150, 500]}
+      therapy_session:  {base: 50.0,  statutory_rate: 0.60, deductible: 0.0, typical_price: [50, 80]}
+      specialist_visit: {base: 30.0,  statutory_rate: 0.70, deductible: 2.0, typical_price: [50, 120]}
+  BE:
+    currency: EUR
+    acts:
+      gp_visit:         {base: 31.0,  statutory_rate: 0.75, deductible: 0.0, typical_price: [31, 45]}
+      physio_session:   {base: 30.0,  statutory_rate: 0.75, deductible: 0.0, typical_price: [30, 45]}
+      dental_crown:     {base: 0.0,   statutory_rate: 0.00, deductible: 0.0, typical_price: [500, 900]}
+      glasses:          {base: 0.0,   statutory_rate: 0.00, deductible: 0.0, typical_price: [150, 450]}
+      therapy_session:  {base: 75.0,  statutory_rate: 0.70, deductible: 0.0, typical_price: [60, 90]}
+      specialist_visit: {base: 45.0,  statutory_rate: 0.75, deductible: 0.0, typical_price: [50, 100]}
+  ES:
+    currency: EUR
+    acts:                             # private care: the public system pays nothing towards it
+      gp_visit:         {base: 0.0, statutory_rate: 0.0, deductible: 0.0, typical_price: [40, 70]}
+      physio_session:   {base: 0.0, statutory_rate: 0.0, deductible: 0.0, typical_price: [35, 60]}
+      dental_crown:     {base: 0.0, statutory_rate: 0.0, deductible: 0.0, typical_price: [400, 750]}
+      glasses:          {base: 0.0, statutory_rate: 0.0, deductible: 0.0, typical_price: [120, 400]}
+      therapy_session:  {base: 0.0, statutory_rate: 0.0, deductible: 0.0, typical_price: [50, 80]}
+      specialist_visit: {base: 0.0, statutory_rate: 0.0, deductible: 0.0, typical_price: [60, 120]}
+plans:                                # top-up share of what is left after the statutory part, and a cap per act
+  FR: {essential: {top_up: 0.5, cap: 100}, standard: {top_up: 0.8, cap: 300}, premium: {top_up: 1.0, cap: 600}}
+  BE: {essential: {top_up: 0.4, cap: 80},  standard: {top_up: 0.7, cap: 250}, premium: {top_up: 0.9, cap: 500}}
+  ES: {essential: {top_up: 0.3, cap: 60},  standard: {top_up: 0.6, cap: 200}, premium: {top_up: 0.8, cap: 450}}

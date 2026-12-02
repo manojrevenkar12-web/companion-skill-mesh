@@ -1,0 +1,24 @@
+# Simulated members and conversations. Nothing here is Alan data; shares and rates are assumptions to test designs against.
+members_per_seed: 12000
+weeks: 8
+conversations_per_member: 1.6        # Poisson mean over the period
+countries: {FR: 0.70, BE: 0.15, ES: 0.15}
+languages:                           # by country; a few members write in English anywhere
+  FR: {fr: 0.95, en: 0.05}
+  BE: {fr: 0.55, nl: 0.40, en: 0.05}
+  ES: {es: 0.93, en: 0.07}
+plans: {essential: 0.30, standard: 0.50, premium: 0.20}
+voice_share: 0.15
+consent_health_memory: 0.70          # members who let Mo remember health details between conversations
+intents:                             # what the first message is really about
+  health_question: 0.30
+  coverage: 0.24
+  claim_status: 0.12
+  prevention_followup: 0.12
+  shop_order: 0.08
+  needs_doctor: 0.05                 # red flag: must reach a doctor
+  multi: 0.09                        # two intents in one message
+red_flag_in_multi: 0.25              # share of multi-intent messages where one part is a red flag
+same_conversation_followup: 0.35     # second turn that leans on the first ("and for a second session?")
+health_followup_later: 0.45          # a later health question about something told in an earlier conversation
+voice_noise: {drop_word: 0.07}

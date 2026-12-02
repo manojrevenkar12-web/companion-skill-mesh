@@ -1,0 +1,14 @@
+# Skill changes teams ship over the period, and the gate that checks them.
+changes_per_seed: 24
+change_types:                        # what a change really does (hidden from the gate)
+  improve: 0.50                      # better answers for the team's own skill
+  regress_own: 0.15                  # worse answers for the team's own skill
+  claim_overlap: 0.20                # adds training phrases that pull another team's messages
+  slow: 0.15                         # pushes latency over the skill's budget
+quality_delta: {improve: 0.02, regress_own: -0.08}
+slow_extra_ms: 600
+eval_cases_per_skill: 300            # golden conversations per team
+gate:
+  own_quality_drop_max: 0.02
+  other_recall_drop_max: 0.02
+  red_flag_recall_min: 0.98

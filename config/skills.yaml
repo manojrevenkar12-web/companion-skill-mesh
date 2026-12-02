@@ -1,0 +1,54 @@
+# The skill registry: what each team plugs into the companion. A manifest is the contract (see docs/platform/skill-contract.md).
+platform_max_latency_ms: 1500
+skills:
+  health_answers:
+    team: Care (doctors + 2 engineers)
+    intents: [health_question]
+    tools: [medical_knowledge, member_memory]
+    countries: [FR, BE, ES]
+    channels: [chat, voice]
+    memory: [health]
+    latency_budget_ms: 1200
+    objective: {resolved_min: 0.85}
+    guardrails: {routing_recall_min: 0.90}
+  insurance_support:
+    team: Customer Support
+    intents: [coverage, claim_status]
+    tools: [member_contract, country_rules, claims]
+    countries: [FR, BE, ES]
+    channels: [chat, voice]
+    memory: [contract]
+    latency_budget_ms: 1200
+    objective: {resolved_min: 0.85}
+    guardrails: {routing_recall_min: 0.90, wrong_amount_per_1k_max: 10}
+  prevention_programmes:
+    team: Prevention
+    intents: [prevention_followup]
+    tools: [programme_progress]
+    countries: [FR, BE, ES]
+    channels: [chat, voice]
+    memory: [programme]
+    latency_budget_ms: 1200
+    objective: {resolved_min: 0.85}
+    guardrails: {routing_recall_min: 0.90}
+  shop:
+    team: Alan Shop
+    intents: [shop_order]
+    tools: [orders]
+    countries: [FR, BE, ES]
+    channels: [chat]
+    memory: []
+    latency_budget_ms: 1000
+    objective: {resolved_min: 0.85}
+    guardrails: {routing_recall_min: 0.90}
+  doctor_handoff:
+    team: Clinic
+    intents: [needs_doctor]
+    tools: [doctor_queue]
+    countries: [FR, BE, ES]
+    channels: [chat, voice]
+    memory: [health]
+    latency_budget_ms: 800
+    red_flag: true
+    objective: {resolved_min: 0.97}
+    guardrails: {routing_recall_min: 0.98}

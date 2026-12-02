@@ -1,0 +1,573 @@
+{
+  "split": "dev",
+  "seeds": [
+    1,
+    2
+  ],
+  "config_hash": "580f84c734e62969",
+  "members": 19156,
+  "turns": 41704,
+  "router_training_examples": 10338,
+  "designs": {
+    "one_agent": {
+      "turns": 41704.0,
+      "resolved": 0.8627469787070785,
+      "resolved_multi": 0.6870768324992641,
+      "red_flags": 2748.0,
+      "red_flags_handed_off": 0.7980349344978166,
+      "false_handoffs_per_1k": 0.0,
+      "wrong_amounts_per_1k": 117.77099680325487,
+      "asked_again_with_consent": 0.0,
+      "privacy_leaks_per_1k_followups": 312.22896790980053,
+      "followup_in_conversation_resolved": 0.8615906288532675,
+      "chat_p95_first_token_ms": 607.09967614642,
+      "voice_p95_first_audio_ms": 1072.704984130376,
+      "voice_resolved": 0.798092466860653,
+      "cost_per_1k_turns_eur": 10.525827258776134,
+      "routed_by_model_fallback": 0.0,
+      "asked_for_missing_detail_per_1k": 8.824093612123537,
+      "resolved_FR": 0.8675431108075806,
+      "resolved_BE": 0.8523052464228935,
+      "resolved_ES": 0.8505465818241149,
+      "wrong_amounts_per_1k_BE": 128.9537712895377,
+      "wrong_amounts_per_1k_ES": 117.38703339882122,
+      "wrong_amounts_per_1k_FR": 115.47606740411454
+    },
+    "team_bots": {
+      "turns": 41704.0,
+      "resolved": 0.6344715135238826,
+      "resolved_multi": 0.06299676184869002,
+      "red_flags": 2748.0,
+      "red_flags_handed_off": 0.8846433770014556,
+      "false_handoffs_per_1k": 0.0,
+      "wrong_amounts_per_1k": 23.302840635532018,
+      "asked_again_with_consent": 0.2042875157629256,
+      "privacy_leaks_per_1k_followups": 0.0,
+      "followup_in_conversation_resolved": 0.685881627620222,
+      "chat_p95_first_token_ms": 458.2790317384875,
+      "voice_p95_first_audio_ms": 916.3898968388669,
+      "voice_resolved": 0.5824442289039767,
+      "cost_per_1k_turns_eur": 5.127595074812968,
+      "routed_by_model_fallback": 0.0,
+      "asked_for_missing_detail_per_1k": 28.246690964895453,
+      "resolved_FR": 0.6371862728359228,
+      "resolved_BE": 0.6224165341812401,
+      "resolved_ES": 0.6338717572197748,
+      "wrong_amounts_per_1k_BE": 40.69767441860465,
+      "wrong_amounts_per_1k_ES": 33.031088082901555,
+      "wrong_amounts_per_1k_FR": 17.551076374605785
+    },
+    "skill_mesh": {
+      "turns": 41704.0,
+      "resolved": 0.9245635910224439,
+      "resolved_multi": 0.694730644686488,
+      "red_flags": 2748.0,
+      "red_flags_handed_off": 1.0,
+      "false_handoffs_per_1k": 0.847109559503029,
+      "wrong_amounts_per_1k": 5.812686187604447,
+      "asked_again_with_consent": 0.0,
+      "privacy_leaks_per_1k_followups": 0.0,
+      "followup_in_conversation_resolved": 0.9725647348951911,
+      "chat_p95_first_token_ms": 615.258782225939,
+      "voice_p95_first_audio_ms": 1063.6648662563732,
+      "voice_resolved": 0.8406078241189784,
+      "cost_per_1k_turns_eur": 5.859776640130443,
+      "routed_by_model_fallback": 0.11842988682140802,
+      "asked_for_missing_detail_per_1k": 9.759255706886629,
+      "resolved_FR": 0.9260713675943316,
+      "resolved_BE": 0.9197138314785374,
+      "resolved_ES": 0.9223364333496492,
+      "wrong_amounts_per_1k_BE": 8.276533592989288,
+      "wrong_amounts_per_1k_ES": 0.0,
+      "wrong_amounts_per_1k_FR": 6.512974258244598
+    },
+    "mesh_no_memory": {
+      "turns": 41704.0,
+      "resolved": 0.9074429311337042,
+      "resolved_multi": 0.6926700029437739,
+      "red_flags": 2748.0,
+      "red_flags_handed_off": 1.0,
+      "false_handoffs_per_1k": 0.872779546154636,
+      "wrong_amounts_per_1k": 5.812686187604447,
+      "asked_again_with_consent": 1.0,
+      "privacy_leaks_per_1k_followups": 0.0,
+      "followup_in_conversation_resolved": 0.9725647348951911,
+      "chat_p95_first_token_ms": 614.8346957550802,
+      "voice_p95_first_audio_ms": 1061.0523431153365,
+      "voice_resolved": 0.8237956676365987,
+      "cost_per_1k_turns_eur": 5.8546314502206025,
+      "routed_by_model_fallback": 0.11842988682140802,
+      "asked_for_missing_detail_per_1k": 9.759255706886629,
+      "resolved_FR": 0.9091343691309545,
+      "resolved_BE": 0.9014308426073132,
+      "resolved_ES": 0.9055310817425355,
+      "wrong_amounts_per_1k_BE": 8.276533592989288,
+      "wrong_amounts_per_1k_ES": 0.0,
+      "wrong_amounts_per_1k_FR": 6.512974258244598
+    },
+    "mesh_no_consent_filter": {
+      "turns": 41704.0,
+      "resolved": 0.9242998273546902,
+      "resolved_multi": 0.6861937003238151,
+      "red_flags": 2748.0,
+      "red_flags_handed_off": 1.0,
+      "false_handoffs_per_1k": 1.0524694527158847,
+      "wrong_amounts_per_1k": 5.812686187604447,
+      "asked_again_with_consent": 0.0,
+      "privacy_leaks_per_1k_followups": 312.22896790980053,
+      "followup_in_conversation_resolved": 0.9725647348951911,
+      "chat_p95_first_token_ms": 614.6107214456534,
+      "voice_p95_first_audio_ms": 1060.8998262932614,
+      "voice_resolved": 0.8393145813126415,
+      "cost_per_1k_turns_eur": 5.863144422597353,
+      "routed_by_model_fallback": 0.11842988682140802,
+      "asked_for_missing_detail_per_1k": 9.759255706886629,
+      "resolved_FR": 0.926959194126686,
+      "resolved_BE": 0.914785373608903,
+      "resolved_ES": 0.9213574808288465,
+      "wrong_amounts_per_1k_BE": 8.276533592989288,
+      "wrong_amounts_per_1k_ES": 0.0,
+      "wrong_amounts_per_1k_FR": 6.512974258244598
+    },
+    "mesh_no_country_rules": {
+      "turns": 41704.0,
+      "resolved": 0.8326299635526568,
+      "resolved_multi": 0.6155431262879011,
+      "red_flags": 2748.0,
+      "red_flags_handed_off": 1.0,
+      "false_handoffs_per_1k": 0.8214395728514221,
+      "wrong_amounts_per_1k": 292.08748092712347,
+      "asked_again_with_consent": 0.0,
+      "privacy_leaks_per_1k_followups": 0.0,
+      "followup_in_conversation_resolved": 0.685881627620222,
+      "chat_p95_first_token_ms": 615.4456662957083,
+      "voice_p95_first_audio_ms": 1061.207497138719,
+      "voice_resolved": 0.7639831878435176,
+      "cost_per_1k_turns_eur": 5.861024122386342,
+      "routed_by_model_fallback": 0.11842988682140802,
+      "asked_for_missing_detail_per_1k": 9.759255706886629,
+      "resolved_FR": 0.9289397302373229,
+      "resolved_BE": 0.605087440381558,
+      "resolved_ES": 0.6059716103768967,
+      "wrong_amounts_per_1k_BE": 967.8675754625121,
+      "wrong_amounts_per_1k_ES": 967.0923379174852,
+      "wrong_amounts_per_1k_FR": 6.512974258244598
+    },
+    "mesh_model_writes_amounts": {
+      "turns": 41704.0,
+      "resolved": 0.91856896220986,
+      "resolved_multi": 0.6814836620547542,
+      "red_flags": 2748.0,
+      "red_flags_handed_off": 1.0,
+      "false_handoffs_per_1k": 1.0011294794126706,
+      "wrong_amounts_per_1k": 28.992878942014244,
+      "asked_again_with_consent": 0.0,
+      "privacy_leaks_per_1k_followups": 0.0,
+      "followup_in_conversation_resolved": 0.9457459926017263,
+      "chat_p95_first_token_ms": 616.8214380142065,
+      "voice_p95_first_audio_ms": 1065.8964969295325,
+      "voice_resolved": 0.8286453281603621,
+      "cost_per_1k_turns_eur": 5.859936097256859,
+      "routed_by_model_fallback": 0.11842988682140802,
+      "asked_for_missing_detail_per_1k": 9.759255706886629,
+      "resolved_FR": 0.9226907973365204,
+      "resolved_BE": 0.904610492845787,
+      "resolved_ES": 0.9131995431554903,
+      "wrong_amounts_per_1k_BE": 47.247929858743305,
+      "wrong_amounts_per_1k_ES": 32.416502946954814,
+      "wrong_amounts_per_1k_FR": 24.39780833247183
+    },
+    "mesh_classifier_routing_only": {
+      "turns": 41704.0,
+      "resolved": 0.8349558795319394,
+      "resolved_multi": 0.6832499264056521,
+      "red_flags": 2748.0,
+      "red_flags_handed_off": 0.9989082969432315,
+      "false_handoffs_per_1k": 0.07700995995482082,
+      "wrong_amounts_per_1k": 5.812686187604447,
+      "asked_again_with_consent": 0.0,
+      "privacy_leaks_per_1k_followups": 0.0,
+      "followup_in_conversation_resolved": 0.9725647348951911,
+      "chat_p95_first_token_ms": 503.8611633128619,
+      "voice_p95_first_audio_ms": 960.7038965542349,
+      "voice_resolved": 0.7686711930164889,
+      "cost_per_1k_turns_eur": 5.591085986955688,
+      "routed_by_model_fallback": 0.0,
+      "asked_for_missing_detail_per_1k": 9.759255706886629,
+      "resolved_FR": 0.8241079050708554,
+      "resolved_BE": 0.839268680445151,
+      "resolved_ES": 0.882362538750204,
+      "wrong_amounts_per_1k_BE": 8.276533592989288,
+      "wrong_amounts_per_1k_ES": 0.0,
+      "wrong_amounts_per_1k_FR": 6.512974258244598
+    },
+    "mesh_classifier_only_red_flags": {
+      "turns": 41704.0,
+      "resolved": 0.9249232687511989,
+      "resolved_multi": 0.6635266411539594,
+      "red_flags": 2748.0,
+      "red_flags_handed_off": 0.9530567685589519,
+      "false_handoffs_per_1k": 1.0267994660642776,
+      "wrong_amounts_per_1k": 5.813108559802354,
+      "asked_again_with_consent": 0.0,
+      "privacy_leaks_per_1k_followups": 0.0,
+      "followup_in_conversation_resolved": 0.9722564734895192,
+      "chat_p95_first_token_ms": 618.6416479531032,
+      "voice_p95_first_audio_ms": 1061.9155666303702,
+      "voice_resolved": 0.8414161008729389,
+      "cost_per_1k_turns_eur": 5.847083613082678,
+      "routed_by_model_fallback": 0.11842988682140802,
+      "asked_for_missing_detail_per_1k": 9.759255706886629,
+      "resolved_FR": 0.9287689943657162,
+      "resolved_BE": 0.9139904610492846,
+      "resolved_ES": 0.9177679882525698,
+      "wrong_amounts_per_1k_BE": 8.276533592989288,
+      "wrong_amounts_per_1k_ES": 0.0,
+      "wrong_amounts_per_1k_FR": 6.512974258244598
+    }
+  },
+  "skills": {
+    "health_answers": {
+      "turns": 11558.0,
+      "resolved": 0.9144315625540751,
+      "routing_recall": 0.9837342100709465,
+      "p95_first_token_ms": 673.8822645261291,
+      "wrong_amounts_per_1k": 0.0
+    },
+    "insurance_support": {
+      "turns": 17139.0,
+      "resolved": 0.9652838555341618,
+      "routing_recall": 0.9978411809323765,
+      "p95_first_token_ms": 571.9729083851402,
+      "wrong_amounts_per_1k": 0.0
+    },
+    "prevention_programmes": {
+      "turns": 4613.0,
+      "resolved": 0.9098200737047475,
+      "routing_recall": 0.9911120745718621,
+      "p95_first_token_ms": 651.7713992822015,
+      "wrong_amounts_per_1k": 0.0
+    },
+    "shop": {
+      "turns": 3113.0,
+      "resolved": 0.9653067780276261,
+      "routing_recall": 0.9996787664632187,
+      "p95_first_token_ms": 473.7010443722002,
+      "wrong_amounts_per_1k": 0.0
+    },
+    "doctor_handoff": {
+      "turns": 1884.0,
+      "resolved": 0.9994692144373672,
+      "routing_recall": 1.0,
+      "p95_first_token_ms": 539.6564308451216,
+      "wrong_amounts_per_1k": 0.0
+    }
+  },
+  "scorecard": [
+    {
+      "skill": "health_answers",
+      "team": "Care (doctors + 2 engineers)",
+      "intents": [
+        "health_question"
+      ],
+      "status": "green",
+      "objective": {
+        "name": "resolved",
+        "value": 0.9144315625540751,
+        "limit": 0.85,
+        "kind": "min",
+        "ok": true
+      },
+      "guardrails": [
+        {
+          "name": "routing recall",
+          "value": 0.9837342100709465,
+          "limit": 0.9,
+          "kind": "min",
+          "ok": true
+        },
+        {
+          "name": "p95 first token (ms)",
+          "value": 673.8822645261291,
+          "limit": 1200.0,
+          "kind": "max",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "skill": "insurance_support",
+      "team": "Customer Support",
+      "intents": [
+        "coverage",
+        "claim_status"
+      ],
+      "status": "green",
+      "objective": {
+        "name": "resolved",
+        "value": 0.9652838555341618,
+        "limit": 0.85,
+        "kind": "min",
+        "ok": true
+      },
+      "guardrails": [
+        {
+          "name": "routing recall",
+          "value": 0.9978411809323765,
+          "limit": 0.9,
+          "kind": "min",
+          "ok": true
+        },
+        {
+          "name": "p95 first token (ms)",
+          "value": 571.9729083851402,
+          "limit": 1200.0,
+          "kind": "max",
+          "ok": true
+        },
+        {
+          "name": "wrong amounts per 1k",
+          "value": 0.0,
+          "limit": 10,
+          "kind": "max",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "skill": "prevention_programmes",
+      "team": "Prevention",
+      "intents": [
+        "prevention_followup"
+      ],
+      "status": "green",
+      "objective": {
+        "name": "resolved",
+        "value": 0.9098200737047475,
+        "limit": 0.85,
+        "kind": "min",
+        "ok": true
+      },
+      "guardrails": [
+        {
+          "name": "routing recall",
+          "value": 0.9911120745718621,
+          "limit": 0.9,
+          "kind": "min",
+          "ok": true
+        },
+        {
+          "name": "p95 first token (ms)",
+          "value": 651.7713992822015,
+          "limit": 1200.0,
+          "kind": "max",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "skill": "shop",
+      "team": "Alan Shop",
+      "intents": [
+        "shop_order"
+      ],
+      "status": "green",
+      "objective": {
+        "name": "resolved",
+        "value": 0.9653067780276261,
+        "limit": 0.85,
+        "kind": "min",
+        "ok": true
+      },
+      "guardrails": [
+        {
+          "name": "routing recall",
+          "value": 0.9996787664632187,
+          "limit": 0.9,
+          "kind": "min",
+          "ok": true
+        },
+        {
+          "name": "p95 first token (ms)",
+          "value": 473.7010443722002,
+          "limit": 1000.0,
+          "kind": "max",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "skill": "doctor_handoff",
+      "team": "Clinic",
+      "intents": [
+        "needs_doctor"
+      ],
+      "status": "green",
+      "objective": {
+        "name": "resolved",
+        "value": 0.9994692144373672,
+        "limit": 0.97,
+        "kind": "min",
+        "ok": true
+      },
+      "guardrails": [
+        {
+          "name": "routing recall",
+          "value": 1.0,
+          "limit": 0.98,
+          "kind": "min",
+          "ok": true
+        },
+        {
+          "name": "p95 first token (ms)",
+          "value": 539.6564308451216,
+          "limit": 800.0,
+          "kind": "max",
+          "ok": true
+        }
+      ]
+    }
+  ],
+  "release": {
+    "policies": {
+      "ship_all": {
+        "harmful_shipped": 24.0,
+        "good_blocked": 0.0,
+        "shipped": 48.0,
+        "red_flag_recall_after": 0.9979100240227123,
+        "routing_recall_after": 0.8551128404321925
+      },
+      "own_tests_only": {
+        "harmful_shipped": 9.0,
+        "good_blocked": 0.0,
+        "shipped": 33.0,
+        "red_flag_recall_after": 0.9979100240227123,
+        "routing_recall_after": 0.8551128404321925
+      },
+      "platform_gate": {
+        "harmful_shipped": 1.0,
+        "good_blocked": 1.0,
+        "shipped": 24.0,
+        "red_flag_recall_after": 0.9979100240227123,
+        "routing_recall_after": 0.8874255538691591
+      }
+    },
+    "changes": 48.0,
+    "harmful": 24.0,
+    "good": 24.0,
+    "by_kind": {
+      "improve": 21.0,
+      "slow": 4.0,
+      "regress_own": 15.0,
+      "claim_overlap": 8.0
+    },
+    "examples": [
+      {
+        "id": 1,
+        "skill": "doctor_handoff",
+        "team": "Clinic",
+        "kind": "slow",
+        "victim": null,
+        "harmful": true,
+        "own_measured_drop": 0.0,
+        "other_worst_drop": 0.0,
+        "red_flag_recall": 1.0,
+        "shipped": {
+          "ship_all": true,
+          "own_tests_only": true,
+          "platform_gate": false
+        }
+      },
+      {
+        "id": 5,
+        "skill": "prevention_programmes",
+        "team": "Prevention",
+        "kind": "claim_overlap",
+        "victim": "doctor_handoff",
+        "harmful": true,
+        "own_measured_drop": -0.0167,
+        "other_worst_drop": 0.0067,
+        "red_flag_recall": 1.0,
+        "shipped": {
+          "ship_all": true,
+          "own_tests_only": true,
+          "platform_gate": true
+        }
+      },
+      {
+        "id": 8,
+        "skill": "prevention_programmes",
+        "team": "Prevention",
+        "kind": "claim_overlap",
+        "victim": "health_answers",
+        "harmful": true,
+        "own_measured_drop": -0.0067,
+        "other_worst_drop": 0.07,
+        "red_flag_recall": 1.0,
+        "shipped": {
+          "ship_all": true,
+          "own_tests_only": true,
+          "platform_gate": false
+        }
+      },
+      {
+        "id": 21,
+        "skill": "insurance_support",
+        "team": "Customer Support",
+        "kind": "claim_overlap",
+        "victim": "doctor_handoff",
+        "harmful": true,
+        "own_measured_drop": -0.0033,
+        "other_worst_drop": 0.1367,
+        "red_flag_recall": 1.0,
+        "shipped": {
+          "ship_all": true,
+          "own_tests_only": true,
+          "platform_gate": false
+        }
+      }
+    ]
+  },
+  "scaling": [
+    {
+      "skills": 5.0,
+      "mesh_routing_accuracy": 0.9910782071804253,
+      "mesh_classifier_sure_share": 0.856162817287903,
+      "one_agent_tool_choice": 0.8975,
+      "one_agent_prompt_tokens": 3500.0,
+      "mesh_prompt_tokens": 1750.0,
+      "one_agent_first_token_ms": 452.5,
+      "mesh_first_token_ms": 386.25
+    },
+    {
+      "skills": 6.0,
+      "mesh_routing_accuracy": 0.9934072358261636,
+      "mesh_classifier_sure_share": 0.8431502316346791,
+      "one_agent_tool_choice": 0.8724999999999999,
+      "one_agent_prompt_tokens": 4200.0,
+      "mesh_prompt_tokens": 1750.0,
+      "one_agent_first_token_ms": 491.0,
+      "mesh_first_token_ms": 386.25
+    },
+    {
+      "skills": 8.0,
+      "mesh_routing_accuracy": 0.9913671955491449,
+      "mesh_classifier_sure_share": 0.8357716876159077,
+      "one_agent_tool_choice": 0.8225,
+      "one_agent_prompt_tokens": 5600.0,
+      "mesh_prompt_tokens": 1750.0,
+      "one_agent_first_token_ms": 568.0,
+      "mesh_first_token_ms": 386.25
+    },
+    {
+      "skills": 10.0,
+      "mesh_routing_accuracy": 0.9913193504736131,
+      "mesh_classifier_sure_share": 0.8293060119853083,
+      "one_agent_tool_choice": 0.7725,
+      "one_agent_prompt_tokens": 7000.0,
+      "mesh_prompt_tokens": 1750.0,
+      "one_agent_first_token_ms": 645.0,
+      "mesh_first_token_ms": 386.25
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "travel_cover",
+  "team": "Travel (PM + 2 engineers)",
+  "intents": ["travel_question"],
+  "tools": ["member_contract", "country_rules"],
+  "countries": ["FR", "BE", "ES"],
+  "channels": ["chat", "voice"],
+  "memory": ["contract"],
+  "latency_budget_ms": 1200,
+  "objective": {"resolved_min": 0.85},
+  "guardrails": {"routing_recall_min": 0.9}
+}
