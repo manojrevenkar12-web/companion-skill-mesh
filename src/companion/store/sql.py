@@ -5,7 +5,7 @@ from __future__ import annotations
 
 from datetime import UTC, datetime
 
-from sqlalchemy import Boolean, DateTime, String, Text, create_engine, delete, select
+from sqlalchemy import Boolean, DateTime, String, Text, create_engine, delete, select, text
 from sqlalchemy.engine import Engine
 from sqlalchemy.orm import DeclarativeBase, Mapped, Session, mapped_column
 
@@ -48,7 +48,11 @@ class TurnRow(Base):
 class SqlStore:
     def __init__(self, url: str) -> None:
         self.engine: Engine = create_engine(url, future=True)
-        Base.metadata.create_all(self.engine)
+        with self.engine.begin() as conn:
+            if conn.dialect.name == "postgresql":
+                # Several workers start at once; one creates the tables while the others wait.
+                conn.execute(text("SELECT pg_advisory_xact_lock(724001)"))
+            Base.metadata.create_all(conn)
 
     # profile ------------------------------------------------------------------------------------------------
     def upsert_member(self, p: Profile) -> None:
